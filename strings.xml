@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">AI Global Translator</string>
+    <string name="tagline">Your World, Your Language</string>
+    <string name="tagline_bn">আপনার পৃথিবী, আপনার ভাষা</string>
+    <string name="bismillah_arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</string>
+    <string name="greeting_bn">আসসালামু আলাইকুম ওয়া রহমাতুল্লাহি ওয়া বারাকাতুহ। বিসমিল্লাহির রাহমানির রাহিম। আল্লাহর নামে আমাদের এই কার্যক্রম শুরু করছি।</string>
+    <string name="voice_greeting_bn">আসসালামু আলাইকুম ওয়া রহমাতুল্লাহি ওয়া বারাকাতুহ। বিসমিল্লাহির রাহমানির রাহিম। আল্লাহর নামে আমাদের এই কার্যক্রম শুরু করছি। বলুন, আজ আমরা কীভাবে আপনাকে সাহায্য করতে পারি?</string>
+    <string name="firebase_required_banner">AI ফিচারগুলোর জন্য Firebase AI Logic সক্রিয় করা প্রয়োজন। বর্তমানে নমুনা (Placeholder) উত্তর দেখানো হচ্ছে।</string>
+    <string name="islamic_free_forever">চিরতরে সম্পূর্ণ বিনামূল্যে — কখনো কোনো পেমেন্ট বা সাবস্ক্রিপশন নেই</string>
+    <string name="bkash_nagad_number">01787080825</string>
+    <string name="cd_app_logo">AI Global Translator geometric emblem</string>
+    <string name="cd_hero_banner">Islamic geometric arch hero banner</string>
+    <string name="cd_islamic_header">Islamic knowledge architectural header</string>
+    <string name="cd_security_shield">AI security shield emblem</string>
+    <string name="cd_back">ফিরে যান</string>
+    <string name="cd_menu">মেনু</string>
+    <string name="cd_swap_lang">ভাষা অদলবদল করুন</string>
+    <string name="cd_copy">কপি করুন</string>
+    <string name="cd_share">শেয়ার করুন</string>
+    <string name="cd_speak">শুনুন</string>
+    <string name="cd_stop">থামুন</string>
+    <string name="cd_delete">মুছে ফেলুন</string>
+    <string name="cd_mic">মাইক্রোফোন</string>
+</resources>
